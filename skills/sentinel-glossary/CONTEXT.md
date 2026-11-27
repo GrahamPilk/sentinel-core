@@ -48,6 +48,10 @@ What Nyx may do in each product. By default Nyx is read-only: it can point out c
 **Data Pool**:
 The private store every product writes to. Each product reads only what it needs. Nyx reads across it, which lets Nyx connect things like "shipped till 3am and skipped legs".
 
+**Sentinel Life**:
+Graham's private personal dashboard. It is not part of the ecosystem and not a product, and its character Anna is not Nyx. It will be retired once the Sentinel App is live.
+_Avoid_: treating Sentinel Life, or Anna, as part of Sentinel
+
 ## Relationships
 
 - **Sentinel** contains many **Products**
