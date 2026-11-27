@@ -3,9 +3,13 @@ name: sentinel-launch
 description: How Sentinel markets and launches: social handles, channel voice, build-in-public posts and the launch checklist. Use when writing marketing copy, social posts, waitlist or launch emails, or planning a product's launch.
 ---
 
+## Domain
+
+`sentinelcode.dev`, registered on Cloudflare. It hosts the umbrella site for now, with Sentinel Code front and center. An ecosystem-wide domain is still open.
+
 ## Launch order (ecosystem)
 
-1. Domain and trademark check (USPTO classes 9 and 42)
+1. Domain (done: sentinelcode.dev) and trademark check (USPTO classes 9 and 42)
 2. `sentinel-core` with these skills
 3. Umbrella site live, coming-soon plus waitlist, with a page for Sentinel Code
 4. Build-in-public posts on the Sentinel social handles
