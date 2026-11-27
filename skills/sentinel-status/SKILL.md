@@ -18,12 +18,15 @@ updated: 2026-11-27
 ---
 
 ## Shipped
+
 - Phase 8: Info DB (#10)
 
 ## In progress
+
 - Phase 9: agent grid
 
 ## Decisions waiting on Graham
+
 1. Approve the 9 prefab agent roles
 ```
 
@@ -31,5 +34,6 @@ updated: 2026-11-27
 
 - The frontmatter is what HQ parses. Fill all six fields every time, and use `none` instead of leaving a field blank.
 - `updated` is the date of this edit.
+- Run the repo's formatter on `STATUS.md` before committing (Prettier wants a blank line under each heading).
 - Keep the body under 40 lines: latest first, and drop shipped items older than the last 5.
 - `blocked_on` names a person and the specific decision, so it can be answered without context.
