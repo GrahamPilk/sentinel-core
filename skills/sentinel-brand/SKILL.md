@@ -1,0 +1,50 @@
+---
+name: sentinel-brand
+description: Sentinel's brand system: naming, product lineup, colors, type, UI/UX rules and voice. Use when building or reviewing any UI, picking colors or fonts, naming a product or feature, or writing user-facing copy.
+---
+
+## Naming
+
+- Every product is **Sentinel <Product>**: Sentinel Code, Sentinel Lift. Shorten to the product name only after the full name has appeared once.
+- **Sentinel** alone means the whole ecosystem. **Nyx** is the character, never a product or the brand.
+- Terms come from the `sentinel-glossary` skill.
+
+## Lineup
+
+| Product | Where | State |
+|---|---|---|
+| Sentinel Code | Desktop (Tauri) | Building, private beta first |
+| Sentinel App | iOS (Expo), hosts products as Tabs | Not started |
+| Life Dashboard | Tab in the Sentinel App | Planned |
+| Lift, Capture, Study, CRM, Terminal | Future products | Coming soon |
+
+## Color
+
+| Token | Value | Use |
+|---|---|---|
+| `--bg` | `#0a0a0b` | page background (near-black) |
+| `--panel` | `#111113` | raised surfaces |
+| `--line` | `#232327` | 1px borders |
+| `--fg` | `#ececee` | primary text |
+| `--muted` | `#8b8b93` | secondary text |
+| `--nyx` | `#f71c68` | the one brand accent: Nyx, active and focus states, primary emphasis |
+| `--nyx-mint` | `#89e8b2` | Nyx's eyes and success moments only |
+
+`#f71c68` is the only accent. One magenta-red element per view draws the eye; a second dilutes it. Status colors (ok, warn, error) stay muted and visibly different from `--nyx`. Code reads tokens from the shared tokens package and never uses raw hex.
+
+## Type
+
+Open decision: Inter + JetBrains Mono (shipped in Sentinel Code) or Geist + Geist Mono (waitlist mockup). Until it's settled, use whatever the repo already ships and flag the choice in review.
+
+## UI/UX rules
+
+- Dark by default, calm and dense, like Linear or Vercel.
+- 1px borders define structure. Corners are 4–6px.
+- Flat surfaces: no drop shadows, no gradients, no blurred blobs.
+- Motion is small and quick (120–200ms), and stops under `prefers-reduced-motion`.
+- Mono type for data, labels, commands and numbers. Sans for everything else.
+- Every screen works at phone width with a 16px gutter.
+
+## Voice
+
+Plain, short and confident. Lead with what the user gets. Concrete numbers over adjectives ("62% of your 5h window", not "powerful insights"). Sentence case everywhere. Nyx has her own voice: see `nyx-persona`.

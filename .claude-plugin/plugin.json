@@ -1,0 +1,15 @@
+{
+  "name": "sentinel",
+  "version": "0.1.0",
+  "description": "Sentinel ecosystem skills: brand, Nyx persona, glossary, stack, data pool, status and launch.",
+  "author": { "name": "Graham" },
+  "skills": [
+    "./skills/sentinel-brand",
+    "./skills/nyx-persona",
+    "./skills/sentinel-glossary",
+    "./skills/sentinel-stack",
+    "./skills/sentinel-data-pool",
+    "./skills/sentinel-status",
+    "./skills/sentinel-launch"
+  ]
+}

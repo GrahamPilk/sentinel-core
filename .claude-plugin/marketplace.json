@@ -1,0 +1,12 @@
+{
+  "name": "sentinel-core",
+  "owner": { "name": "Graham" },
+  "description": "Source of truth for every Sentinel project: brand, Nyx, glossary, stack, data pool, status and launch.",
+  "plugins": [
+    {
+      "name": "sentinel",
+      "source": "./",
+      "description": "Sentinel ecosystem skills: brand, Nyx persona, glossary, stack, data pool, status and launch."
+    }
+  ]
+}
