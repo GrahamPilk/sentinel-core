@@ -18,6 +18,21 @@ description: Sentinel's brand system: naming, product lineup, colors, type, UI/U
 | Life Dashboard | Tab in the Sentinel App | Planned |
 | Lift, Capture, Study, CRM, Terminal | Future products | Coming soon |
 
+## Plans
+
+One plan per Sentinel Account covers every product. Each plan includes the one below it, so nobody pays twice.
+
+| Plan | Price | What it adds | Sold through |
+|---|---|---|---|
+| Free | $0 | Ads in the phone products (Talos, Peppers); Sentinel Code Free (1 project, up to 3 agents) | n/a |
+| Sentinel Plus | $4.99/mo or $39.99/yr | No ads and premium features in every phone product | Apple in-app purchase in each iOS app (no link-out) |
+| Sentinel Pro | $15/mo (founder $10) | Sentinel Code Pro (agent grid, Dashboard mode, history) and Nyx, plus everything in Plus | Stripe |
+| Sentinel Teams | $25/seat/mo (founder $18) | Pro for every seat | Stripe |
+
+- No ads in Sentinel Code, ever. Ads run only in the phone products, and only for Free.
+- Copy says "Sentinel Plus", never "remove ads" or a product-specific upgrade name.
+- Products check the plan through `rpc('my_plan')` on the shared Supabase project, plus the RevenueCat entitlement `plus` on iPhone.
+
 ## Color
 
 | Token | Value | Use |
