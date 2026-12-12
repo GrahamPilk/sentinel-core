@@ -47,6 +47,14 @@ One plan per Sentinel Account covers every product. Each plan includes the one b
 
 `#f71c68` is the only accent. One magenta-red element per view draws the eye; a second dilutes it. Status colors (ok, warn, error) stay muted and visibly different from `--nyx`. Code reads tokens from the shared tokens package and never uses raw hex.
 
+## Logo
+
+The **Lens**: an angular eye with a `#f71c68` diamond pupil (Graham, 2026-12-12). One logo for Sentinel and every product. Files and usage rules live in `brand/logo/` at the root of this repo ([README](../../brand/logo/README.md)): mark, wordmark, app icon, favicon, PNGs.
+
+- The pupil is the view's one `--nyx` accent. Lines are `--fg` on dark, `--bg` on light.
+- Products use the wordmark plus the product name in `--muted` ("Sentinel Code"). Don't make per-product logos.
+- Repos copy the files they need from `brand/logo/` and note the sentinel-core commit they came from.
+
 ## Type
 
 Open decision: Inter + JetBrains Mono (shipped in Sentinel Code) or Geist + Geist Mono (waitlist mockup). Until it's settled, use whatever the repo already ships and flag the choice in review.
