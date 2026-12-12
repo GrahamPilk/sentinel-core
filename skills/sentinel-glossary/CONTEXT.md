@@ -29,6 +29,20 @@ Sentinel Code's notes store: markdown notes with search, backlinks and history.
 The one login a user has across every product.
 _Avoid_: "account" for a product's social or marketing handle (call that a **Social Handle**)
 
+**Plan**:
+What a **Sentinel Account** pays for. One plan covers every product, and each plan includes the one below it. The plans are **Free**, **Sentinel Plus**, **Sentinel Pro** and **Sentinel Teams**.
+_Avoid_: per-product upgrades such as "Talos Pro" or "Peppers remove ads"
+
+**Sentinel Plus**:
+The $4.99/month ($39.99/year) plan for the phone products: no ads and premium features in every one of them. Sold on iPhone through Apple in-app purchase only.
+_Avoid_: "ad-free upgrade", "remove ads purchase"
+
+**Sentinel Pro**:
+The $15/month plan (founder $10): Sentinel Code Pro, Nyx, and everything in Sentinel Plus. Sold through Stripe.
+
+**Sentinel Teams**:
+Sentinel Pro per seat, $25/seat/month (founder $18), with shared billing.
+
 **Social Handle**:
 A product's own social or marketing account. Each product gets its own so it stays professional.
 
@@ -57,6 +71,7 @@ _Avoid_: treating Sentinel Life, or Anna, as part of Sentinel
 - **Sentinel** contains many **Products**
 - The **Sentinel App** shows a user's chosen **Products** as **Tabs**
 - Every **Product** writes to one shared **Data Pool**
+- A **Sentinel Account** has one **Plan**; Teams includes Pro, Pro includes Plus, Plus includes Free
 - **Nyx** is one persona across every **Product** and reads the **Data Pool**
 
 ## Flagged ambiguities
