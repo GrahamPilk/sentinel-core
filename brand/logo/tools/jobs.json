@@ -14,16 +14,18 @@
     "opaque": true
   },
   {
-    "src": "brand/logo/favicon.svg",
+    "src": "brand/logo/sentinel-app-icon.svg",
     "out": "brand/logo/png/icon-512.png",
     "w": 512,
-    "h": 512
+    "h": 512,
+    "opaque": true
   },
   {
-    "src": "brand/logo/favicon.svg",
+    "src": "brand/logo/sentinel-app-icon.svg",
     "out": "brand/logo/png/icon-192.png",
     "w": 192,
-    "h": 192
+    "h": 192,
+    "opaque": true
   },
   {
     "src": "brand/logo/favicon.svg",
@@ -45,26 +47,26 @@
   },
   {
     "src": "brand/logo/sentinel-mark.svg",
-    "out": "brand/logo/png/mark-512.png",
-    "w": 512,
-    "h": 512
+    "out": "brand/logo/png/mark-1200.png",
+    "w": 1200,
+    "h": 746
   },
   {
     "src": "brand/logo/sentinel-mark-dark.svg",
-    "out": "brand/logo/png/mark-dark-512.png",
-    "w": 512,
-    "h": 512
+    "out": "brand/logo/png/mark-dark-1200.png",
+    "w": 1200,
+    "h": 746
   },
   {
     "src": "brand/logo/sentinel-wordmark.svg",
     "out": "brand/logo/png/wordmark-1200.png",
     "w": 1200,
-    "h": 192
+    "h": 305
   },
   {
     "src": "brand/logo/sentinel-wordmark-dark.svg",
     "out": "brand/logo/png/wordmark-dark-1200.png",
     "w": 1200,
-    "h": 192
+    "h": 305
   }
 ]

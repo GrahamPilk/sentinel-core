@@ -49,9 +49,11 @@ One plan per Sentinel Account covers every product. Each plan includes the one b
 
 ## Logo
 
-The **Lens**: an angular eye with a `#f71c68` diamond pupil (Graham, 2026-12-12). One logo for Sentinel and every product. Files and usage rules live in `brand/logo/` at the root of this repo ([README](../../brand/logo/README.md)): mark, wordmark, app icon, favicon, PNGs.
+The **planet**: a 3D sphere of white points with uneven spacing (close on the land, spread over the oceans), joined by fine lines, with a thin dotted ring and a `#f71c68` moon (Graham, 2026-12-13; replaces the Lens). One logo for Sentinel and every product. Files, detail levels and usage rules live in `brand/logo/` at the root of this repo ([README](../../brand/logo/README.md)): full, icon and small marks, wordmark, app icon, favicon, PNGs, and the generator.
 
-- The pupil is the view's one `--nyx` accent. Lines are `--fg` on dark, `--bg` on light.
+- The moon is the view's one `--nyx` accent. Points and lines are `--fg` on dark, `--bg` on light.
+- Pick the detail level by size: full at 200 px and up, icon from 40 to 200 px (and the app icon), small under 40 px.
+- The soft halos on some points are the one exception to the flat rule. UI stays flat.
 - Products use the wordmark plus the product name in `--muted` ("Sentinel Code"). Don't make per-product logos.
 - Repos copy the files they need from `brand/logo/` and note the sentinel-core commit they came from.
 
