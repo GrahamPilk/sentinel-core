@@ -25,11 +25,11 @@ One plan per Sentinel Account covers every product. Each plan includes the one b
 | Plan | Price | What it adds | Sold through |
 |---|---|---|---|
 | Free | $0 | Ads in the phone products (Talos, Peppers); Sentinel Code Free (1 project, up to 3 agents) | n/a |
-| Sentinel Plus | $4.99/mo or $39.99/yr | No ads and premium features in every phone product | Apple in-app purchase in each iOS app (no link-out) |
-| Sentinel Pro | $15/mo (founder $10) | Sentinel Code Pro (agent grid, Dashboard mode, history) and Nyx, plus everything in Plus | Stripe |
+| Sentinel Plus | $4.99/mo or $23.99/yr | No ads and premium features in every phone product | Apple in-app purchase in each iOS app (no link-out) |
+| Sentinel Pro | $14.99/mo (founder $10) | Sentinel Code Pro (agent grid, Dashboard mode, history) and Nyx, plus everything in Plus | Stripe |
 | Sentinel Teams | $25/seat/mo (founder $18) | Pro for every seat | Stripe |
 
-- No ads in Sentinel Code, ever. Ads run only in the phone products, and only for Free.
+- No ads in Sentinel Code, ever. Ads run only in the phone products, and only for Free. Non-personalized ads are fine (Graham, 2026-12-21).
 - Copy says "Sentinel Plus", never "remove ads" or a product-specific upgrade name.
 - Products check the plan through `rpc('my_plan')` on the shared Supabase project, plus the RevenueCat entitlement `plus` on iPhone.
 

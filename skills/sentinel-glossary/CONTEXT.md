@@ -34,11 +34,11 @@ What a **Sentinel Account** pays for. One plan covers every product, and each pl
 _Avoid_: per-product upgrades such as "Talos Pro" or "Peppers remove ads"
 
 **Sentinel Plus**:
-The $4.99/month ($39.99/year) plan for the phone products: no ads and premium features in every one of them. Sold on iPhone through Apple in-app purchase only.
+The $4.99/month ($23.99/year) plan for the phone products: no ads and premium features in every one of them. Sold on iPhone through Apple in-app purchase only.
 _Avoid_: "ad-free upgrade", "remove ads purchase"
 
 **Sentinel Pro**:
-The $15/month plan (founder $10): Sentinel Code Pro, Nyx, and everything in Sentinel Plus. Sold through Stripe.
+The $14.99/month plan (founder $10): Sentinel Code Pro, Nyx, and everything in Sentinel Plus. Sold through Stripe.
 
 **Sentinel Teams**:
 Sentinel Pro per seat, $25/seat/month (founder $18), with shared billing.
